@@ -12,9 +12,9 @@
     "7707379530809429255"
   ],
   "consecutive_failures": 0,
-  "last_remind_ts": null,
+  "last_remind_ts": 1796092237,
   "last_alert_ts": null,
   "last_blind_warn_ts": null,
   "alerting": false,
-  "last_update_ts": 1796027936
+  "last_update_ts": 1796092242
 }
