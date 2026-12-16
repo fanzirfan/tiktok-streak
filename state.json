@@ -1,7 +1,6 @@
 {
-  "last_seen_ts": 1797343618,
+  "last_seen_ts": 1797410473,
   "last_top_ids": [
-    "7719097541735779590",
     "7718408110733708564",
     "7719174623732190485",
     "7717687101252308230",
@@ -16,5 +15,5 @@
   "last_alert_ts": null,
   "last_blind_warn_ts": null,
   "alerting": false,
-  "last_update_ts": 1797343621
+  "last_update_ts": 1797410476
 }
